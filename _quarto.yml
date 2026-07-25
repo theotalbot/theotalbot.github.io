@@ -3,15 +3,15 @@ project:
   output-dir: docs
 
 website:
-  title: "Your Name"
+  title: "Theodore Talbot"
   navbar:
     right:
       - href: index.qmd
         text: Home
       - href: blog.qmd
         text: Blog
-      - href: cv.qmd
-        text: CV
+      - href: writing.qmd
+        text: Writing
       - href: about.qmd
         text: About
       - href: contact.qmd
