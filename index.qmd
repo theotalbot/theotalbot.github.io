@@ -1,7 +1,5 @@
 ---
-title: "Test"
+title: "Thoughtfull"
 ---
 
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+This is your landing page — the "current projects / tell my story" page, mirroring Owen's home. Something like:

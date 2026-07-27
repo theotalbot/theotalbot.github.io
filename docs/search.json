@@ -2,15 +2,71 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Test",
+    "title": "Thoughtfull",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "This is your landing page — the “current projects / tell my story” page, mirroring Owen’s home. Something like:"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site"
+    "text": "About Theo."
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Getting started",
+    "section": "",
+    "text": "Your first post goes here."
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Getting started\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#current-work",
+    "href": "index.html#current-work",
+    "title": "Thoughtfull",
+    "section": "",
+    "text": "I am…"
+  },
+  {
+    "objectID": "index.html#home",
+    "href": "index.html#home",
+    "title": "Thoughtfull",
+    "section": "Home",
+    "text": "Home\nA few lines of story, with a link to your fuller about page."
+  },
+  {
+    "objectID": "index.html#blog",
+    "href": "index.html#blog",
+    "title": "Thoughtfull",
+    "section": "Blog",
+    "text": "Blog"
+  },
+  {
+    "objectID": "index.html#writing",
+    "href": "index.html#writing",
+    "title": "Thoughtfull",
+    "section": "Writing",
+    "text": "Writing"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Thoughtfull",
+    "section": "Contact",
+    "text": "Contact"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "About",
+    "section": "",
+    "text": "About Theo."
   }
 ]
