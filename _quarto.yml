@@ -10,6 +10,11 @@ website:
         text: Home
       - href: blog.qmd
         text: Blog
+<<<<<<< HEAD
+=======
+      - href: writing.qmd
+        text: Writing
+>>>>>>> 376ff08448b054d9930e669157101512d0ccbe98
       - href: about.qmd
         text: About
       - href: writing.qmd

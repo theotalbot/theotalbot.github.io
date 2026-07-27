@@ -2,4 +2,9 @@
 title: "Thoughtfull"
 ---
 
+<<<<<<< HEAD
 This is your landing page — the "current projects / tell my story" page, mirroring Owen's home. Something like:
+=======
+This is a Quarto website.
+
+>>>>>>> 376ff08448b054d9930e669157101512d0ccbe98

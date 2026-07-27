@@ -4,13 +4,18 @@
     "href": "index.html",
     "title": "Thoughtfull",
     "section": "",
+<<<<<<< HEAD
     "text": "This is your landing page — the “current projects / tell my story” page, mirroring Owen’s home. Something like:"
+=======
+    "text": "This is a Quarto website."
+>>>>>>> 376ff08448b054d9930e669157101512d0ccbe98
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
+<<<<<<< HEAD
     "text": "About Theo."
   },
   {
@@ -61,12 +66,19 @@
     "title": "Thoughtfull",
     "section": "Contact",
     "text": "Contact"
+=======
+    "text": "About this site"
+>>>>>>> 376ff08448b054d9930e669157101512d0ccbe98
   },
   {
     "objectID": "contact.html",
     "href": "contact.html",
     "title": "About",
     "section": "",
+<<<<<<< HEAD
     "text": "About Theo."
+=======
+    "text": "About this site"
+>>>>>>> 376ff08448b054d9930e669157101512d0ccbe98
   }
 ]
