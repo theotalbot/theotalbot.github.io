@@ -4,20 +4,34 @@ project:
 
 website:
   title: "Theodore Talbot"
+  site-url: "https://theotalbot.github.io"
+  description: "Writing on climate policy and industrial decarbonization."
   navbar:
-    right:
+    title: "Theodore Talbot"
+    left:
       - href: index.qmd
         text: Home
       - href: blog.qmd
         text: Blog
-      - href: writing.qmd
-        text: Writing
+      - href: publications.qmd
+        text: Publications
       - href: about.qmd
         text: About
       - href: contact.qmd
         text: Contact
+  search:
+    location: navbar
+    type: overlay
+  page-footer:
+    left: "© 2026 Theodore Talbot"
+    right:
+      - icon: envelope
+        href: contact.qmd
 
 format:
   html:
     theme: cosmo
     css: styles.css
+    toc: false
+    grid:
+      body-width: 780px

@@ -1,22 +1,52 @@
 [
   {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Longer-form policy papers, reports, and research. Entries below are placeholders — replace with real publications as they’re ready.\n\nLorem ipsum: a policy framework for hard-to-abate sectors\n\nWorking paper · 2026\n\nSed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.\n\n\nDolor sit amet: financing constraints on low-emission fuels\n\nReport · Center for Zero Carbon Shipping · 2025\n\nNemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.\n\n\nConsectetur adipiscing: credible commitment devices in sovereign lending\n\nJournal article · 2024\n\nNeque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Thoughtfull",
+    "title": "Theodore Talbot",
     "section": "",
-<<<<<<< HEAD
-    "text": "This is your landing page — the “current projects / tell my story” page, mirroring Owen’s home. Something like:"
-=======
-    "text": "This is a Quarto website."
->>>>>>> 376ff08448b054d9930e669157101512d0ccbe98
+    "text": "Economist. Policy design for hard-to-abate sectors.\nLorem ipsum dolor sit amet, consectetur adipiscing elit. I write about the economics and design of climate policy — particularly the instruments needed to make fossil energy pay for its externalities, and the market-making tools needed to scale low-emission fuels in shipping, aviation, and other hard-to-abate industries."
+  },
+  {
+    "objectID": "index.html#current-focus",
+    "href": "index.html#current-focus",
+    "title": "Theodore Talbot",
+    "section": "Current focus",
+    "text": "Current focus\nSed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat:\n\nDuis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.\nExcepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.\nSed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium."
+  },
+  {
+    "objectID": "index.html#recent-writing",
+    "href": "index.html#recent-writing",
+    "title": "Theodore Talbot",
+    "section": "Recent writing",
+    "text": "Recent writing\nRead recent posts on the blog, or browse publications for longer-form policy work. To get in touch, visit the contact page."
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Shorter, more frequent notes on climate policy, industrial decarbonization, and the economics of hard-to-abate sectors.\n\n\n\n\n\n\n\n\n\nGetting started\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-<<<<<<< HEAD
-    "text": "About Theo."
+    "text": "This is the website of Theo Talbot. I am an economist who makes things.\nI currently work on industrial decarbonization and climate policy. At the Center, I lead a group of economists, quants, and policy experts focused on enabling and accelerating industrial decarbonization in the shipping and other hard to abate sectors.\nHard to abate means hard to electrify. Sectors like aviation, shipping, and cement production require energy that is too dense to be replaced by batteries given today’s energy density per unit weight limits. These industries therefore must switch to low-emission fuels to decarbonize. We can make these fuels, but because fossil energy does not pay for climate damage — its externality is not taxed — and is actively subsidised, low-emission energy remains unscaled and uncompetitive.\nAccordingly, my group’s strategic focus is two fold. First, to enable thoughtful, industry-informed policy regimes that make using fossil energy more expensive. Second, to accelerate the market for low-emission energy through cross-sector collaboration, effective design of subsidy regimes for future fuels, and other market-making and market-accelerating tools.\nAt the Center, my group has made a best-in-class integrated assessment model for decarbonization pathways open source, analysed the financing constraints to hydrogen-based fuels, and supported multiple negotiation parties at the United Nations body shaping what is poised to be the only global binding climate regulation in place in any sector.\nPreviously, I built various innovative financing solutions for better international development outcomes. I coined the term “pause clause” to describe pre-agreed repayment triggers in sovereign lending arrangements, and led work that helped cause these provisions to be adopted in billions of dollars of sovereign lending by both the private sector and international financial institutions like The World Bank.\nWhile at the World Bank, I developed the GPE Multiplier, a resource matching facility and model that helped to mobilize and streamline (“harmonize” in development jargon) billions in new financing for social sector programs in low- to lower-middle income countries; led work on a new sovereign debt swap model that facilitates debt reduction and reinvests freed resources (the money that would have been used to service debt) into education programs that build human capital; and set up a thematic financing facility for girls’ education.\nIn previous roles at the Center for Global Development, I worked on sustainable financing topics. This included convening the Payouts for Perils working group. The group proposed novel approaches for applying insurance principles and risk management tools to improve humanitarian assistance: using contracts that pay out based on pre-agreed risks can obviate the fundraising cycle of waiting until disasters happen to secure resources to protect vulnerable people from their consequences. These approaches are now bearing considerable fruit. A growing number of organizations have used insurance-based instruments to hedge their unique financial risks, and to respond more effectively to crises.\nEarlier in my career, I worked at line ministries in the Pacific (as an ODI Fellow for the Government of Vanuatu) and in Vietnam, where I managed internationally-funded research programmes at the Central Institute for Economic Management, a national policy think and do tank in the Ministry of Planning and Investment.\nI am half Indian and half English. I grew up mainly in India and Ethiopia. I live in Denmark, where I am a permanent resident. I am a UK citizen and Overseas Citizen of India card holder.\nYou can read my work on these topics here, or get in touch if you are working on these topics and reckon you can improve work I am doing, or believe I can help with yours."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Get in touch if you’re working on climate policy, industrial decarbonization, or sovereign finance, and think there’s something useful to compare notes on.\n\nEmail: lorem.ipsum@example.com\nLinkedIn: linkedin.com/in/lorem-ipsum\nX / Twitter: @loremipsum\n\n(Placeholder contact details — swap in the real ones before publishing.)"
   },
   {
     "objectID": "posts/welcome/index.html",
@@ -24,61 +54,5 @@
     "title": "Getting started",
     "section": "",
     "text": "Your first post goes here."
-  },
-  {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
-    "section": "",
-    "text": "Getting started\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJul 24, 2026\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "index.html#current-work",
-    "href": "index.html#current-work",
-    "title": "Thoughtfull",
-    "section": "",
-    "text": "I am…"
-  },
-  {
-    "objectID": "index.html#home",
-    "href": "index.html#home",
-    "title": "Thoughtfull",
-    "section": "Home",
-    "text": "Home\nA few lines of story, with a link to your fuller about page."
-  },
-  {
-    "objectID": "index.html#blog",
-    "href": "index.html#blog",
-    "title": "Thoughtfull",
-    "section": "Blog",
-    "text": "Blog"
-  },
-  {
-    "objectID": "index.html#writing",
-    "href": "index.html#writing",
-    "title": "Thoughtfull",
-    "section": "Writing",
-    "text": "Writing"
-  },
-  {
-    "objectID": "index.html#contact",
-    "href": "index.html#contact",
-    "title": "Thoughtfull",
-    "section": "Contact",
-    "text": "Contact"
-=======
-    "text": "About this site"
->>>>>>> 376ff08448b054d9930e669157101512d0ccbe98
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "About",
-    "section": "",
-<<<<<<< HEAD
-    "text": "About Theo."
-=======
-    "text": "About this site"
->>>>>>> 376ff08448b054d9930e669157101512d0ccbe98
   }
 ]

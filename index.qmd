@@ -1,6 +1,32 @@
 ---
-title: "Thoughtfull"
+title: "Theodore Talbot"
+page-layout: article
 ---
 
-This is a Quarto website.
+::: {.tagline}
+Economist. Policy design for hard-to-abate sectors.
+:::
 
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. I write about the
+economics and design of climate policy — particularly the instruments needed
+to make fossil energy pay for its externalities, and the market-making tools
+needed to scale low-emission fuels in shipping, aviation, and other
+hard-to-abate industries.
+
+## Current focus
+
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+commodo consequat:
+
+- Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+  dolore eu fugiat nulla pariatur.
+- Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+  deserunt mollit anim id est laborum.
+- Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+  accusantium doloremque laudantium.
+
+## Recent writing
+
+Read recent posts on the [blog](blog.qmd), or browse [publications](publications.qmd)
+for longer-form policy work. To get in touch, visit the [contact](contact.qmd) page.

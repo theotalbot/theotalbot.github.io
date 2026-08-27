@@ -6,4 +6,8 @@ listing:
   type: default
   categories: true
   feed: true
+  fields: [date, title, description, categories]
 ---
+
+Shorter, more frequent notes on climate policy, industrial decarbonization,
+and the economics of hard-to-abate sectors.
