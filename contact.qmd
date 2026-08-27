@@ -1,5 +1,13 @@
 ---
-title: "About"
+title: "Contact"
 ---
 
-About this site
+Get in touch if you're working on climate policy, industrial
+decarbonization, or sovereign finance, and think there's something useful
+to compare notes on.
+
+- **Email:** [lorem.ipsum@example.com](mailto:lorem.ipsum@example.com)
+- **LinkedIn:** [linkedin.com/in/lorem-ipsum](#)
+- **X / Twitter:** [@loremipsum](#)
+
+*(Placeholder contact details — swap in the real ones before publishing.)*
